@@ -1,72 +1,72 @@
 [
  {
   "src": "HN",
-  "title": "AI made self-hosting fun again",
-  "url": "https://janlukas.blog/posts/ai-self-hosting",
-  "discuss": "https://news.ycombinator.com/item?id=50660180",
-  "score": 946,
-  "comments": 457,
-  "age_h": 19.1,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "The group chat where your AI talks behind your back",
-  "url": "https://construct22.com/",
-  "discuss": "https://news.ycombinator.com/item?id=50663595",
-  "score": 542,
-  "comments": 239,
-  "age_h": 10.1,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-  "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-  "discuss": "https://news.ycombinator.com/item?id=50653477",
-  "score": 393,
-  "comments": 321,
-  "age_h": 31.1,
-  "text": ""
- },
- {
-  "src": "HN",
   "title": "Claude sabotaging ML research tasks?",
   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
   "discuss": "https://news.ycombinator.com/item?id=50664325",
-  "score": 244,
-  "comments": 141,
-  "age_h": 8.4,
+  "score": 743,
+  "comments": 324,
+  "age_h": 31.3,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "Tracking Diseases Cured by AI",
-  "url": "https://diseasescuredbyai.com/",
-  "discuss": "https://news.ycombinator.com/item?id=50657307",
-  "score": 314,
-  "comments": 190,
-  "age_h": 23.6,
+  "title": "Group chat where your AI talks behind your back",
+  "url": "https://construct22.com/",
+  "discuss": "https://news.ycombinator.com/item?id=50663595",
+  "score": 723,
+  "comments": 291,
+  "age_h": 33.0,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "OpenAI may be in cost control mode",
-  "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-  "discuss": "https://news.ycombinator.com/item?id=50652527",
-  "score": 351,
-  "comments": 353,
-  "age_h": 33.3,
+  "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+  "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+  "discuss": "https://news.ycombinator.com/item?id=50672565",
+  "score": 507,
+  "comments": 179,
+  "age_h": 16.6,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "\"What's Claude's Fursona?\" and Other Questions",
+  "title": "Claude Code sabotage: preliminary benchmarking",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "discuss": "https://news.ycombinator.com/item?id=50676390",
+  "score": 322,
+  "comments": 114,
+  "age_h": 5.1,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "I'm Scared of AI",
+  "url": "https://thesoapbox.email/archive/3",
+  "discuss": "https://news.ycombinator.com/item?id=50669561",
+  "score": 217,
+  "comments": 248,
+  "age_h": 22.0,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+  "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+  "discuss": "https://news.ycombinator.com/item?id=50673521",
+  "score": 199,
+  "comments": 155,
+  "age_h": 14.2,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "\"What's Claude's fursona?\" and other questions",
   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
   "discuss": "https://news.ycombinator.com/item?id=50662933",
-  "score": 104,
-  "comments": 81,
-  "age_h": 11.9,
+  "score": 204,
+  "comments": 198,
+  "age_h": 34.8,
   "text": ""
  },
  {
@@ -74,10 +74,30 @@
   "title": "AI on brink of making online security useless, mathematicians fear",
   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
   "discuss": "https://news.ycombinator.com/item?id=50665488",
-  "score": 82,
-  "comments": 96,
-  "age_h": 5.7,
+  "score": 119,
+  "comments": 163,
+  "age_h": 28.6,
   "text": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;4hRp8\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;4hRp8</a>"
+ },
+ {
+  "src": "HN",
+  "title": "GPT 6.2 Astra solves a historical mystery",
+  "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+  "discuss": "https://news.ycombinator.com/item?id=50667744",
+  "score": 167,
+  "comments": 1,
+  "age_h": 24.7,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+  "url": "https://github.com/skeeto/prospero",
+  "discuss": "https://news.ycombinator.com/item?id=50671275",
+  "score": 84,
+  "comments": 36,
+  "age_h": 19.3,
+  "text": ""
  },
  {
   "src": "lobsters",
@@ -99,28 +119,6 @@
   "comments": 4,
   "age_h": 12.0,
   "created": "2026-10-27T14:08:23.211-05:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-  "url": "https://arxiv.org/abs/2605.29713",
-  "discuss": "https://lobste.rs/s/0aungk/little_book_generative_ai_foundations",
-  "score": 12,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-11-13T22:51:14.032-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "libreagi - save OS models",
-  "url": "https://libreagi.com/",
-  "discuss": "https://lobste.rs/s/7c4iar/libreagi_save_os_models",
-  "score": 10,
-  "comments": 6,
-  "age_h": 12.0,
-  "created": "2026-11-12T09:35:46.353-06:00",
   "text": ""
  }
 ]
