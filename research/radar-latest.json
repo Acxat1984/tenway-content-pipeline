@@ -1,62 +1,22 @@
 [
  {
   "src": "HN",
-  "title": "Prelude 9B open European model",
-  "url": "https://openeurollm.eu/blog/prelude-announcement",
-  "discuss": "https://news.ycombinator.com/item?id=50749376",
-  "score": 934,
-  "comments": 254,
-  "age_h": 21.6,
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "discuss": "https://news.ycombinator.com/item?id=50762585",
+  "score": 958,
+  "comments": 644,
+  "age_h": 23.8,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "How far behind are open-weight models?",
-  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-  "discuss": "https://news.ycombinator.com/item?id=50748168",
-  "score": 745,
-  "comments": 586,
-  "age_h": 22.8,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "I quit big tech to build with AI",
-  "url": "https://drawsolve.com/blog/building-with-ai",
-  "discuss": "https://news.ycombinator.com/item?id=50754860",
-  "score": 728,
-  "comments": 370,
-  "age_h": 14.2,
-  "text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and de"
- },
- {
-  "src": "HN",
-  "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-  "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-  "discuss": "https://news.ycombinator.com/item?id=50747624",
-  "score": 537,
-  "comments": 183,
-  "age_h": 23.3,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-  "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-  "discuss": "https://news.ycombinator.com/item?id=50756365",
-  "score": 316,
-  "comments": 279,
-  "age_h": 10.9,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "A fictional, and simplified, account of an AI-enabled attack",
-  "url": "https://ai-killchain.airwars.org",
-  "discuss": "https://news.ycombinator.com/item?id=50742477",
-  "score": 543,
-  "comments": 441,
-  "age_h": 30.8,
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "discuss": "https://news.ycombinator.com/item?id=50768834",
+  "score": 738,
+  "comments": 367,
+  "age_h": 15.3,
   "text": ""
  },
  {
@@ -64,39 +24,9 @@
   "title": "Intellectual Debt After Generative AI",
   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
   "discuss": "https://news.ycombinator.com/item?id=50757517",
-  "score": 288,
-  "comments": 243,
-  "age_h": 7.7,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Redmond WA Police secretly implemented AI mass surveillance",
-  "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-  "discuss": "https://news.ycombinator.com/item?id=50752383",
-  "score": 254,
-  "comments": 230,
-  "age_h": 18.2,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "An OS with no threads: The Actor Model",
-  "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-  "discuss": "https://news.ycombinator.com/item?id=50758542",
-  "score": 175,
-  "comments": 78,
-  "age_h": 5.6,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Personal Finance in Claude",
-  "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-  "discuss": "https://news.ycombinator.com/item?id=50754549",
-  "score": 191,
-  "comments": 191,
-  "age_h": 14.8,
+  "score": 633,
+  "comments": 429,
+  "age_h": 32.4,
   "text": ""
  },
  {
@@ -104,19 +34,89 @@
   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
   "discuss": "https://news.ycombinator.com/item?id=50760520",
-  "score": 161,
-  "comments": 63,
-  "age_h": 1.6,
+  "score": 606,
+  "comments": 341,
+  "age_h": 26.2,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "Agent harnesses need their eBPF",
-  "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-  "discuss": "https://news.ycombinator.com/item?id=50740535",
-  "score": 292,
-  "comments": 89,
-  "age_h": 35.2,
+  "title": "Claude still falls for old jailbreak exploits",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "discuss": "https://news.ycombinator.com/item?id=50764475",
+  "score": 390,
+  "comments": 229,
+  "age_h": 21.8,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+  "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+  "discuss": "https://news.ycombinator.com/item?id=50756365",
+  "score": 365,
+  "comments": 339,
+  "age_h": 35.6,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "An OS with no threads: The Actor Model",
+  "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+  "discuss": "https://news.ycombinator.com/item?id=50758542",
+  "score": 347,
+  "comments": 155,
+  "age_h": 30.3,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "discuss": "https://news.ycombinator.com/item?id=50769342",
+  "score": 238,
+  "comments": 148,
+  "age_h": 13.9,
+  "text": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...</a>"
+ },
+ {
+  "src": "HN",
+  "title": "The spectrum between coding and vibe coding",
+  "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+  "discuss": "https://news.ycombinator.com/item?id=50763084",
+  "score": 224,
+  "comments": 127,
+  "age_h": 23.3,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "discuss": "https://news.ycombinator.com/item?id=50767519",
+  "score": 232,
+  "comments": 49,
+  "age_h": 17.8,
+  "text": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4</a>"
+ },
+ {
+  "src": "HN",
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+  "discuss": "https://news.ycombinator.com/item?id=50760716",
+  "score": 265,
+  "comments": 149,
+  "age_h": 26.0,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "discuss": "https://news.ycombinator.com/item?id=50765700",
+  "score": 175,
+  "comments": 90,
+  "age_h": 20.3,
   "text": ""
  }
 ]
