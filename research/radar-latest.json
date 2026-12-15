@@ -1,12 +1,52 @@
 [
  {
   "src": "HN",
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "url": "https://news.ycombinator.com/item?id=50890747",
+  "discuss": "https://news.ycombinator.com/item?id=50890747",
+  "score": 535,
+  "comments": 655,
+  "age_h": 11.5,
+  "text": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm interactions online with it, and feeling like there&#x27;s an actual massive job apocalypse coming soon as models become much and much better.\nIt feels awful since I feel like there&#x27;s nothing I can do about it. \nWhite collar jobs? Done. Blue collar and supposedly other &quot;safe&quot; ones? Ove"
+ },
+ {
+  "src": "HN",
+  "title": "Gemini Agent",
+  "url": "https://gemini.google/overview/agent/",
+  "discuss": "https://news.ycombinator.com/item?id=50893169",
+  "score": 419,
+  "comments": 209,
+  "age_h": 9.1,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Tell Congress: No ID Checks for Open Models",
+  "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+  "discuss": "https://news.ycombinator.com/item?id=50892409",
+  "score": 439,
+  "comments": 90,
+  "age_h": 9.8,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Young viewers are losing interest in AI-made content",
+  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "discuss": "https://news.ycombinator.com/item?id=50883914",
+  "score": 569,
+  "comments": 788,
+  "age_h": 24.7,
+  "text": ""
+ },
+ {
+  "src": "HN",
   "title": "AI is writing the equivalent of the public internet every 15 days",
   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
   "discuss": "https://news.ycombinator.com/item?id=50879862",
-  "score": 229,
-  "comments": 182,
-  "age_h": 2.9,
+  "score": 441,
+  "comments": 289,
+  "age_h": 31.2,
   "text": ""
  },
  {
@@ -14,49 +54,59 @@
   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
   "discuss": "https://news.ycombinator.com/item?id=50876782",
-  "score": 205,
-  "comments": 37,
-  "age_h": 7.6,
+  "score": 321,
+  "comments": 46,
+  "age_h": 35.9,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "OpenAI reportedly sees major revenue slowdown",
-  "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-  "discuss": "https://news.ycombinator.com/item?id=50869544",
-  "score": 203,
-  "comments": 164,
-  "age_h": 25.0,
+  "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+  "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+  "discuss": "https://news.ycombinator.com/item?id=50892628",
+  "score": 109,
+  "comments": 81,
+  "age_h": 9.6,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-  "discuss": "https://news.ycombinator.com/item?id=50869724",
-  "score": 219,
-  "comments": 53,
-  "age_h": 24.7,
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "discuss": "https://news.ycombinator.com/item?id=50899404",
+  "score": 113,
+  "comments": 43,
+  "age_h": 1.7,
   "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Force People to Form Models",
+  "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+  "discuss": "https://news.ycombinator.com/item?id=50890881",
+  "score": 98,
+  "comments": 35,
+  "age_h": 11.3,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "How AI is impacting Math 55 at Harvard",
+  "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+  "discuss": "https://news.ycombinator.com/item?id=50886353",
+  "score": 83,
+  "comments": 96,
+  "age_h": 19.5,
+  "text": "<a href=\"https:&#x2F;&#x2F;archive.is&#x2F;pTXxN\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.is&#x2F;pTXxN</a>"
  },
  {
   "src": "HN",
   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
   "url": "https://www.air.security/blog-posts/ai-hulud",
   "discuss": "https://news.ycombinator.com/item?id=50879674",
-  "score": 82,
-  "comments": 41,
-  "age_h": 3.2,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-  "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-  "discuss": "https://news.ycombinator.com/item?id=50869920",
-  "score": 121,
-  "comments": 87,
-  "age_h": 24.4,
+  "score": 105,
+  "comments": 75,
+  "age_h": 31.6,
   "text": ""
  },
  {
@@ -68,61 +118,6 @@
   "comments": 3,
   "age_h": 12.0,
   "created": "2026-12-07T18:14:13.754-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-  "discuss": "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting",
-  "score": 19,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-12-08T21:39:36.928-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-  "url": "https://arxiv.org/abs/2605.29713",
-  "discuss": "https://lobste.rs/s/0aungk/little_book_generative_ai_foundations",
-  "score": 12,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-11-13T22:51:14.032-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "libreagi - save OS models",
-  "url": "https://libreagi.com/",
-  "discuss": "https://lobste.rs/s/7c4iar/libreagi_save_os_models",
-  "score": 10,
-  "comments": 6,
-  "age_h": 12.0,
-  "created": "2026-11-12T09:35:46.353-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
-  "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
-  "discuss": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
-  "score": 9,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-12-03T13:21:28.224-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "Catching prompt injections hidden in PDFs",
-  "url": "https://tomclancy.info/joshua-judges-ruth.html",
-  "discuss": "https://lobste.rs/s/hreu0b/catching_prompt_injections_hidden_pdfs",
-  "score": 5,
-  "comments": 1,
-  "age_h": 12.0,
-  "created": "2026-11-07T13:34:01.032-06:00",
   "text": ""
  }
 ]
