@@ -1,62 +1,12 @@
 [
  {
   "src": "HN",
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-  "discuss": "https://news.ycombinator.com/item?id=50899404",
-  "score": 903,
-  "comments": 429,
-  "age_h": 25.8,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Ask HN: How do you deal with AI anxiety?",
-  "url": "https://news.ycombinator.com/item?id=50890747",
-  "discuss": "https://news.ycombinator.com/item?id=50890747",
-  "score": 670,
-  "comments": 751,
-  "age_h": 35.7,
-  "text": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm interactions online with it, and feeling like there&#x27;s an actual massive job apocalypse coming soon as models become much and much better.<p>It feels awful since I feel like there&#x27;s nothing I can do about it.<p>White collar jobs? Done. Blue collar and supposedly other &quot;safe&quot; ones? "
- },
- {
-  "src": "HN",
-  "title": "Gemini Agent",
-  "url": "https://gemini.google/overview/agent/",
-  "discuss": "https://news.ycombinator.com/item?id=50893169",
-  "score": 625,
-  "comments": 312,
-  "age_h": 33.3,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Go Contributions in the LLM Era",
-  "url": "https://go.dev/blog/llm-era",
-  "discuss": "https://news.ycombinator.com/item?id=50905666",
-  "score": 338,
-  "comments": 116,
-  "age_h": 11.6,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Tell Congress: No ID Checks for Open Models",
-  "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-  "discuss": "https://news.ycombinator.com/item?id=50892409",
-  "score": 543,
-  "comments": 118,
-  "age_h": 34.0,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-  "url": "https://twitter.com/paulg/status/2132515722815316160",
-  "discuss": "https://news.ycombinator.com/item?id=50894420",
-  "score": 325,
-  "comments": 549,
-  "age_h": 32.1,
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "discuss": "https://news.ycombinator.com/item?id=50917761",
+  "score": 544,
+  "comments": 327,
+  "age_h": 6.4,
   "text": ""
  },
  {
@@ -64,19 +14,99 @@
   "title": "Gemini Decision 2",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
   "discuss": "https://news.ycombinator.com/item?id=50911482",
-  "score": 209,
-  "comments": 68,
-  "age_h": 4.4,
+  "score": 562,
+  "comments": 165,
+  "age_h": 19.3,
   "text": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysis-decision-index\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...</a>"
+ },
+ {
+  "src": "HN",
+  "title": "AI was cheap until we couldn't work without it",
+  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "discuss": "https://news.ycombinator.com/item?id=50911359",
+  "score": 356,
+  "comments": 404,
+  "age_h": 19.5,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "discuss": "https://news.ycombinator.com/item?id=50914441",
+  "score": 408,
+  "comments": 252,
+  "age_h": 14.0,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "discuss": "https://news.ycombinator.com/item?id=50905666",
+  "score": 501,
+  "comments": 183,
+  "age_h": 26.5,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "discuss": "https://news.ycombinator.com/item?id=50921547",
+  "score": 237,
+  "comments": 110,
+  "age_h": 1.4,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "discuss": "https://news.ycombinator.com/item?id=50921426",
+  "score": 194,
+  "comments": 52,
+  "age_h": 1.5,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "url": "https://github.com/saadkamal/opensky",
+  "discuss": "https://news.ycombinator.com/item?id=50920909",
+  "score": 145,
+  "comments": 46,
+  "age_h": 2.1,
+  "text": ""
  },
  {
   "src": "HN",
   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
   "url": "https://jo3-l.dev/posts/chonky-sdk/",
   "discuss": "https://news.ycombinator.com/item?id=50906767",
-  "score": 170,
-  "comments": 103,
-  "age_h": 10.2,
+  "score": 242,
+  "comments": 123,
+  "age_h": 25.1,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+  "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+  "discuss": "https://news.ycombinator.com/item?id=50916885",
+  "score": 106,
+  "comments": 56,
+  "age_h": 8.2,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+  "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+  "discuss": "https://news.ycombinator.com/item?id=50912915",
+  "score": 117,
+  "comments": 94,
+  "age_h": 17.1,
   "text": ""
  },
  {
@@ -84,39 +114,9 @@
   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "discuss": "https://news.ycombinator.com/item?id=50906936",
-  "score": 144,
-  "comments": 100,
-  "age_h": 10.0,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "AI was cheap until we couldn't work without it",
-  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-  "discuss": "https://news.ycombinator.com/item?id=50911359",
-  "score": 81,
-  "comments": 140,
-  "age_h": 4.5,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-  "discuss": "https://news.ycombinator.com/item?id=50899093",
-  "score": 146,
-  "comments": 137,
-  "age_h": 26.4,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Browser in the Agent API",
-  "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-  "discuss": "https://news.ycombinator.com/item?id=50905922",
-  "score": 91,
-  "comments": 55,
-  "age_h": 11.3,
+  "score": 155,
+  "comments": 108,
+  "age_h": 24.9,
   "text": ""
  }
 ]
