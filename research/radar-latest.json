@@ -1,62 +1,42 @@
 [
  {
   "src": "HN",
-  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-  "discuss": "https://news.ycombinator.com/item?id=51036170",
-  "score": 1237,
-  "comments": 738,
-  "age_h": 26.6,
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "discuss": "https://news.ycombinator.com/item?id=51053188",
+  "score": 414,
+  "comments": 268,
+  "age_h": 17.5,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-  "url": "https://github.com/openai/codex/issues/70477",
-  "discuss": "https://news.ycombinator.com/item?id=51042083",
-  "score": 497,
-  "comments": 222,
-  "age_h": 18.1,
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "discuss": "https://news.ycombinator.com/item?id=51050528",
+  "score": 330,
+  "comments": 221,
+  "age_h": 21.9,
+  "text": "Just read through Anthropic’s privacy policy<p><a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy</a><p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are &quot;alike&quot; to mine?<p>That would explain these subsidized $20&#x2"
+ },
+ {
+  "src": "HN",
+  "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+  "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+  "discuss": "https://news.ycombinator.com/item?id=51056347",
+  "score": 90,
+  "comments": 101,
+  "age_h": 11.6,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "OpenAI has banned composing music in Codex",
-  "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-  "discuss": "https://news.ycombinator.com/item?id=51036911",
-  "score": 350,
-  "comments": 218,
-  "age_h": 25.3,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-  "url": "https://news.ycombinator.com/item?id=51039208",
-  "discuss": "https://news.ycombinator.com/item?id=51039208",
-  "score": 133,
-  "comments": 127,
-  "age_h": 22.1,
-  "text": "Forgive my Grug-brained question here but I&#x27;ve been stuck on this the last few days so I&#x27;m hoping someone will talk me out of making a foolish spending decision.<p>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it&#x27;s 36 month 0% financing.<p>Recently there&#x27;s been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages"
- },
- {
-  "src": "HN",
-  "title": "Did OpenAI just ban Codex from composing music through code?",
-  "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-  "discuss": "https://news.ycombinator.com/item?id=51033607",
-  "score": 200,
-  "comments": 76,
-  "age_h": 32.7,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-  "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-  "discuss": "https://news.ycombinator.com/item?id=51043481",
-  "score": 109,
-  "comments": 34,
-  "age_h": 15.9,
+  "title": "Bash is the only tool a coding agent needs",
+  "url": "https://ytimesy.com/blog/bash-only",
+  "discuss": "https://news.ycombinator.com/item?id=51055600",
+  "score": 106,
+  "comments": 108,
+  "age_h": 13.1,
   "text": ""
  },
  {
@@ -71,14 +51,35 @@
   "text": ""
  },
  {
+  "src": "HN",
+  "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+  "url": "https://github.com/italianconcerto/roguelm",
+  "discuss": "https://news.ycombinator.com/item?id=51051890",
+  "score": 84,
+  "comments": 12,
+  "age_h": 19.7,
+  "text": ""
+ },
+ {
   "src": "lobsters",
   "title": "Investigating Pangram's false positives and building my own AI detector",
   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
   "discuss": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
-  "score": 50,
-  "comments": 11,
+  "score": 52,
+  "comments": 12,
   "age_h": 12.0,
   "created": "2026-12-22T04:13:44.080-06:00",
+  "text": ""
+ },
+ {
+  "src": "lobsters",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "discuss": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+  "score": 47,
+  "comments": 16,
+  "age_h": 12.0,
+  "created": "2026-12-25T09:10:08.055-06:00",
   "text": ""
  },
  {
