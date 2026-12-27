@@ -1,42 +1,82 @@
 [
  {
   "src": "HN",
-  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-  "discuss": "https://news.ycombinator.com/item?id=51053188",
-  "score": 414,
-  "comments": 268,
-  "age_h": 17.5,
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "discuss": "https://news.ycombinator.com/item?id=51062875",
+  "score": 1095,
+  "comments": 433,
+  "age_h": 21.4,
   "text": ""
  },
  {
   "src": "HN",
-  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-  "url": "https://news.ycombinator.com/item?id=51050528",
-  "discuss": "https://news.ycombinator.com/item?id=51050528",
-  "score": 330,
-  "comments": 221,
-  "age_h": 21.9,
-  "text": "Just read through Anthropic’s privacy policy<p><a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy</a><p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you opt out through your account settings.<p>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are &quot;alike&quot; to mine?<p>That would explain these subsidized $20&#x2"
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "discuss": "https://news.ycombinator.com/item?id=51072023",
+  "score": 209,
+  "comments": 141,
+  "age_h": 4.5,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "discuss": "https://news.ycombinator.com/item?id=51062008",
+  "score": 260,
+  "comments": 146,
+  "age_h": 22.4,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Ask HN: How are you hoping to build a business in the AI era?",
+  "url": "https://news.ycombinator.com/item?id=51063812",
+  "discuss": "https://news.ycombinator.com/item?id=51063812",
+  "score": 195,
+  "comments": 295,
+  "age_h": 20.3,
+  "text": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?"
+ },
+ {
+  "src": "HN",
+  "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+  "url": "https://github.com/CyberTofue/Superintelligence-1",
+  "discuss": "https://news.ycombinator.com/item?id=51062125",
+  "score": 238,
+  "comments": 153,
+  "age_h": 22.3,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Dither is a programming language for creative coding",
+  "url": "https://dither-lang.netlify.app/",
+  "discuss": "https://news.ycombinator.com/item?id=51070142",
+  "score": 123,
+  "comments": 27,
+  "age_h": 9.8,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "US bill would require identity checks to download certain AI models",
+  "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+  "discuss": "https://news.ycombinator.com/item?id=51068225",
+  "score": 128,
+  "comments": 68,
+  "age_h": 14.1,
+  "text": ""
  },
  {
   "src": "HN",
   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
   "discuss": "https://news.ycombinator.com/item?id=51056347",
-  "score": 90,
-  "comments": 101,
-  "age_h": 11.6,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Bash is the only tool a coding agent needs",
-  "url": "https://ytimesy.com/blog/bash-only",
-  "discuss": "https://news.ycombinator.com/item?id=51055600",
-  "score": 106,
-  "comments": 108,
-  "age_h": 13.1,
+  "score": 91,
+  "comments": 106,
+  "age_h": 35.8,
   "text": ""
  },
  {
@@ -51,13 +91,14 @@
   "text": ""
  },
  {
-  "src": "HN",
-  "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-  "url": "https://github.com/italianconcerto/roguelm",
-  "discuss": "https://news.ycombinator.com/item?id=51051890",
-  "score": 84,
-  "comments": 12,
-  "age_h": 19.7,
+  "src": "lobsters",
+  "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "discuss": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+  "score": 58,
+  "comments": 36,
+  "age_h": 12.0,
+  "created": "2026-12-25T09:10:08.055-06:00",
   "text": ""
  },
  {
@@ -73,17 +114,6 @@
  },
  {
   "src": "lobsters",
-  "title": "The Grug Brained AI-Developer: An LLM appendix",
-  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-  "discuss": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
-  "score": 47,
-  "comments": 16,
-  "age_h": 12.0,
-  "created": "2026-12-25T09:10:08.055-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
   "discuss": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
@@ -92,38 +122,5 @@
   "age_h": 12.0,
   "created": "2026-12-07T18:14:13.754-06:00",
   "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-  "discuss": "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting",
-  "score": 19,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-12-08T21:39:36.928-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
-  "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
-  "discuss": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
-  "score": 9,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-12-03T13:21:28.224-06:00",
-  "text": ""
- },
- {
-  "src": "lobsters",
-  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-  "url": "https://www.namtao.com/it-s-not-wasted-data",
-  "discuss": "https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training",
-  "score": 5,
-  "comments": 0,
-  "age_h": 12.0,
-  "created": "2026-12-15T16:02:29.937-06:00",
-  "text": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c"
  }
 ]
