@@ -1,62 +1,112 @@
 [
  {
   "src": "HN",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "url": "https://github.com/openai/codex/issues/71902",
+  "discuss": "https://news.ycombinator.com/item?id=51143884",
+  "score": 767,
+  "comments": 181,
+  "age_h": 7.9,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "discuss": "https://news.ycombinator.com/item?id=51134890",
+  "score": 928,
+  "comments": 614,
+  "age_h": 22.8,
+  "text": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;cyber-security&#x2F;claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel"
+ },
+ {
+  "src": "HN",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "discuss": "https://news.ycombinator.com/item?id=51136885",
+  "score": 956,
+  "comments": 245,
+  "age_h": 20.6,
+  "text": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>"
+ },
+ {
+  "src": "HN",
   "title": "Claude Sift Beacon Evidence",
   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "discuss": "https://news.ycombinator.com/item?id=51130170",
-  "score": 814,
-  "comments": 302,
-  "age_h": 5.9,
-  "text": ""
+  "score": 1358,
+  "comments": 2,
+  "age_h": 30.4,
+  "text": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a>"
  },
  {
   "src": "HN",
-  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-  "discuss": "https://news.ycombinator.com/item?id=51114459",
-  "score": 1409,
-  "comments": 604,
-  "age_h": 34.1,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Shrooms.md – recreational drugs for your agent",
-  "url": "https://github.com/xraymemory/shrooms.md",
-  "discuss": "https://news.ycombinator.com/item?id=51120843",
-  "score": 647,
-  "comments": 181,
-  "age_h": 22.2,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "SpaceX used Anthropic AI to train Grok",
-  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-  "discuss": "https://news.ycombinator.com/item?id=51121955",
-  "score": 542,
-  "comments": 434,
-  "age_h": 20.6,
-  "text": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-elon-musk-spacex-anthropic-openai.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-...</a><p><a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;media-telecom&#x2F;spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&"
- },
- {
-  "src": "HN",
-  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-  "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-  "discuss": "https://news.ycombinator.com/item?id=51127182",
-  "score": 565,
-  "comments": 138,
-  "age_h": 13.5,
-  "text": ""
+  "title": "Ask HN: Good alternatives to Claude?",
+  "url": "https://news.ycombinator.com/item?id=51139409",
+  "discuss": "https://news.ycombinator.com/item?id=51139409",
+  "score": 467,
+  "comments": 283,
+  "age_h": 17.1,
+  "text": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too many weird changes on its own, for &quot;safety&quot; or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that&#x27;s without getting into the recent privacy breaches.<p>Astra is currently ... <i>OK</i>, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?"
  },
  {
   "src": "HN",
   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
   "discuss": "https://news.ycombinator.com/item?id=51130327",
-  "score": 323,
-  "comments": 356,
-  "age_h": 5.5,
+  "score": 523,
+  "comments": 534,
+  "age_h": 29.9,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+  "url": "https://twitter.com/thdxr/status/2138493207973376212",
+  "discuss": "https://news.ycombinator.com/item?id=51138850",
+  "score": 401,
+  "comments": 158,
+  "age_h": 18.0,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+  "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+  "discuss": "https://news.ycombinator.com/item?id=51137223",
+  "score": 329,
+  "comments": 176,
+  "age_h": 20.2,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Tell HN: You can't ever change your Anthropic email",
+  "url": "https://news.ycombinator.com/item?id=51145835",
+  "discuss": "https://news.ycombinator.com/item?id=51145835",
+  "score": 180,
+  "comments": 112,
+  "age_h": 3.2,
+  "text": "I am sure this &quot;isn&#x27;t news&quot; to many of you, but until my partner&#x27;s mail provider locked her out of her account this morning I didn&#x27;t realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading &#x2F; exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says &quot;By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and"
+ },
+ {
+  "src": "HN",
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+  "discuss": "https://news.ycombinator.com/item?id=51133791",
+  "score": 263,
+  "comments": 267,
+  "age_h": 24.1,
+  "text": ""
+ },
+ {
+  "src": "HN",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "discuss": "https://news.ycombinator.com/item?id=51139415",
+  "score": 204,
+  "comments": 156,
+  "age_h": 17.1,
   "text": ""
  },
  {
@@ -64,59 +114,9 @@
   "title": "Request Your Claude Data",
   "url": "https://declauding.org/",
   "discuss": "https://news.ycombinator.com/item?id=51128612",
-  "score": 277,
-  "comments": 42,
-  "age_h": 10.4,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-  "url": "https://www.hallattorneys.com/dockets/anthropic",
-  "discuss": "https://news.ycombinator.com/item?id=51129158",
-  "score": 193,
-  "comments": 46,
-  "age_h": 8.8,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Nobody asked for this AI future",
-  "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-  "discuss": "https://news.ycombinator.com/item?id=51123733",
-  "score": 195,
-  "comments": 216,
-  "age_h": 18.5,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "California outlaws free AI tools that won't tag your pictures",
-  "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-  "discuss": "https://news.ycombinator.com/item?id=51129875",
-  "score": 159,
-  "comments": 62,
-  "age_h": 6.8,
-  "text": ""
- },
- {
-  "src": "HN",
-  "title": "Claude 5.6 now bans genealogical research?",
-  "url": "https://imgur.com/a/3YQon9a",
-  "discuss": "https://news.ycombinator.com/item?id=51122825",
-  "score": 122,
-  "comments": 90,
-  "age_h": 19.5,
-  "text": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I&#x27;ve been playing around with these to investigate my ancestors and learn more about my heritage.<p>To no one&#x27;s surprise, the new &quot;safeguards&quot; have blocked this behavior too. Goodbye Claude."
- },
- {
-  "src": "HN",
-  "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-  "url": "https://arxiv.org/abs/2612.40127",
-  "discuss": "https://news.ycombinator.com/item?id=51125566",
-  "score": 131,
-  "comments": 46,
-  "age_h": 16.2,
+  "score": 286,
+  "comments": 45,
+  "age_h": 34.8,
   "text": ""
  }
 ]
